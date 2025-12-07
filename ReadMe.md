@@ -35,7 +35,7 @@
 
 ---
 
-## 📖 Introduction (परिचय)
+## 📖 Introduction 
 
 NumPy Python ka ek powerful library hai jo **numerical computing** ke liye use hota hai.  
 Is project ke through hum:
@@ -213,5 +213,6 @@ Yeh project **Data Analytics & Machine Learning** ke liye ek perfect starting po
 ### ⭐ If you like this project — please ⭐ the repo & share feedback!
 
 > *“Small consistent projects like this build a strong Data Analyst mindset.”*
+
 
 
