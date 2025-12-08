@@ -1,4 +1,4 @@
-# 📌 NumPy Project 01 – Array Basics Playground  
+#  NumPy Project 01 – Array Basics Playground  
 🔍 *Learn Arrays • Slice • Reshape • Analyze*  
 
 <p align="center">
@@ -175,3 +175,4 @@ If this helped you 👇
 ✨ Please **Star ⭐** the repo — it motivates more open-source contributions!
 
 > “Small consistent projects build a strong Data Analyst mindset.” 🚀
+
