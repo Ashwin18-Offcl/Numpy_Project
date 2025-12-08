@@ -38,21 +38,63 @@ COVID-19 Data Insights uses NumPy to simulate and analyze **30-day case progress
 The goal is to **observe risk trends**, **peak loads**, and **outbreak growth behavior** using numerical computing techniques.
 
 This project demonstrates **real-world epidemiology-style data analysis** using Python.
+---
+
+## 🧠 Objective
+
+- Simulate **30-day case progression** across **3 regions**
+- Analyze **outbreak severity & growth behavior**
+- Detect **peak load days** using NumPy analytics
+- Derive **risk signals** for decision-making
 
 ---
 
-## 🧠 Skills Demonstrated
+## 🧩 Skills Demonstrated
 
-| Data Analytics | Python Techniques | NumPy Concepts |
-|---|---|---|
-| Peak Trend Analysis | Vectorized Computation | Array Creation |
-| Growth Factor Estimation | Aggregation Functions | Column-Stacking |
-| Time-Series Analysis | Convolution (Moving Avg) | Argmax Peak Detection |
+| Data Analytics Skills | NumPy Techniques | Python Concepts |
+|---------------------|----------------|----------------|
+| Growth Factor Measurement | `column_stack()` | Arrays |
+| Peak Day Detection | `argmax()` | Vectorization |
+| Trend Smoothing | `convolve()` | Indexing & Slicing |
+| Regional Risk Comparison | `mean()`, `sum()` | Printing insights |
 
 ---
 
-## 🔁 Workflow / Flowchart — COVID-19 Data Insights
+```mermaid
+graph TD;
+    A[Start] --> B[Create day index 1 to 30];
+    B --> C1[Create Region A case array];
+    B --> C2[Create Region B case array];
+    B --> C3[Create Region C case array];
 
+    C1 --> D[Stack into 30x3 matrix];
+    C2 --> D;
+    C3 --> D;
+
+    D --> E[Calculate totals and averages];
+    E --> F[Find peak day using argmax];
+    F --> G[Apply moving average];
+    G --> H[Calculate growth factor];
+    H --> I[Compare region risk levels];
+    I --> J[Print insights];
+    J --> K[End];
+
+    %% COLORS / STYLES
+    style A fill:#22c55e,stroke:#166534,stroke-width:2px,color:#ffffff;
+    style B fill:#0ea5e9,stroke:#0369a1,stroke-width:2px,color:#0f172a;
+    style C1 fill:#38bdf8,stroke:#0369a1,stroke-width:1px,color:#020617;
+    style C2 fill:#38bdf8,stroke:#0369a1,stroke-width:1px,color:#020617;
+    style C3 fill:#38bdf8,stroke:#0369a1,stroke-width:1px,color:#020617;
+    style D fill:#eab308,stroke:#ca8a04,stroke-width:2px,color:#1f2937;
+    style E fill:#facc15,stroke:#ca8a04,stroke-width:2px,color:#1f2937;
+    style F fill:#fb923c,stroke:#ea580c,stroke-width:2px,color:#111827;
+    style G fill:#fb923c,stroke:#ea580c,stroke-width:2px,color:#111827;
+    style H fill:#f97316,stroke:#c2410c,stroke-width:2px,color:#111827;
+    style I fill:#6366f1,stroke:#4f46e5,stroke-width:2px,color:#e5e7eb;
+    style J fill:#4b5563,stroke:#111827,stroke-width:2px,color:#f9fafb;
+    style K fill:#22c55e,stroke:#166534,stroke-width:2px,color:#ffffff;
+
+```
 
 ### 🌟 Flowchart Meaning (Easy Understanding)
 
