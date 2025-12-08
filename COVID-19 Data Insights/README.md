@@ -2,6 +2,25 @@
 <p align="center">
   <img src="https://github.com/Ashwin18-Offcl/Numpy_Project/blob/master/COVID-19%20Data%20Insights/Documentation/Covid-19%20Data%20Insights.png" width="90%">
 </p>
+🌐 Social Links — Stay Connected
+
+<p align="left">
+  <a href="https://github.com/Ashwin18-Offcl">
+    <img src="https://img.shields.io/badge/GitHub-Ashwin_Panbude-181717?logo=github&style=for-the-badge">
+  </a>
+  <a href="https://www.linkedin.com/in/ashwin-panbude">
+    <img src="https://img.shields.io/badge/LinkedIn-Ashwin_Panbude-0A66C2?logo=linkedin&style=for-the-badge">
+  </a>
+</p>
+⭐ GitHub Repository Engagement Badges
+
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Ashwin18-Offcl/Numpy_Project?style=social">
+  <img src="https://img.shields.io/github/forks/Ashwin18-Offcl/Numpy_Project?style=social">
+  <img src="https://img.shields.io/github/watchers/Ashwin18-Offcl/Numpy_Project?style=social">
+  <img src="https://img.shields.io/github/downloads/Ashwin18-Offcl/Numpy_Project/total?color=blue">
+</p>
+
 
 # 📊 COVID-19 Data Insights — NumPy Analytics Project
 Python · Data Analysis · Growth Trend Monitoring
@@ -12,8 +31,7 @@ Python · Data Analysis · Growth Trend Monitoring
 
 COVID-19 Data Insights uses NumPy to simulate and analyze **30-day case progression** across **three regions (A, B, C)**.  
 The goal is to **observe risk trends**, **peak loads**, and **outbreak growth behavior** using numerical computing techniques.
-
-📌 This project demonstrates **real-world epidemiology-style data analysis** using Python.
+ This project demonstrates **real-world epidemiology-style data analysis** using Python.
 
 ---
 
@@ -142,39 +160,6 @@ Growth Factor (Last 10 vs First 10 Days): 2.72
 
 ---
 
-## ⭐ GitHub Repository Engagement Badges
-
-<p align="left">
-  <img src="https://img.shields.io/github/stars/Ashwin18-Offcl/Numpy_Project?style=social">
-  <img src="https://img.shields.io/github/forks/Ashwin18-Offcl/Numpy_Project?style=social">
-  <img src="https://img.shields.io/github/watchers/Ashwin18-Offcl/Numpy_Project?style=social">
-  <img src="https://img.shields.io/github/downloads/Ashwin18-Offcl/Numpy_Project/total?color=blue">
-</p>
-
----
-
-## 🌐 Social Links — Stay Connected
-
-<p align="left">
-  <a href="https://github.com/Ashwin18-Offcl">
-    <img src="https://img.shields.io/badge/GitHub-Ashwin_Panbude-181717?logo=github&style=for-the-badge">
-  </a>
-  <a href="https://www.linkedin.com/in/ashwin-panbude">
-    <img src="https://img.shields.io/badge/LinkedIn-Ashwin_Panbude-0A66C2?logo=linkedin&style=for-the-badge">
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⭐ If you like this project, please support by giving a STAR!
-</p>
-<p align="center">
-  ✨ More NumPy Analytics Projects coming soon…
-</p>
-```
-
----
 
 ### 🔥 What I Will Add Next (on your request)
 
