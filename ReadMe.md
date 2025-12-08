@@ -3,7 +3,7 @@
   <img src="https://github.com/Ashwin18-Offcl/Numpy_Project/blob/master/Documentation/Numpy_Project%20Image.png" alt="NumPy Project Banner" width="80%">
 </p>
 
-<h1 align="center">📌 NumPy Project 01 – Array Basics Playground</h1>
+<h1 align="center">NumPy Project 01 – Array Basics Playground</h1>
 <h3 align="center">🔍 Learn Arrays • Slice • Reshape • Analyze</h3>
 
 <p align="center">
@@ -213,6 +213,7 @@ Yeh project **Data Analytics & Machine Learning** ke liye ek perfect starting po
 ### ⭐ If you like this project — please ⭐ the repo & share feedback!
 
 > *“Small consistent projects like this build a strong Data Analyst mindset.”*
+
 
 
 
